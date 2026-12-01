@@ -1,0 +1,14 @@
+{
+  "name": "pi-olala-finalization-experiment",
+  "version": "0.1.0",
+  "description": "Experimental Pi extension: clears premature assistant text and sets tool_choice=none after a fully successful read batch (E3-v3 post-tool finalization policy)",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./extensions/index.ts"]
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/policy.test.ts"
+  }
+}
